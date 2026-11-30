@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "owner": "Zylus08",
-  "fetched_at": "2026-11-26T19:12:43Z",
+  "fetched_at": "2026-11-30T15:42:59Z",
   "repository_source": "GitHub REST /users/Zylus08/repos (paginated)",
   "repositories": [
     {
@@ -382,6 +382,19 @@
       "default_branch": "main"
     },
     {
+      "name": "INDIC-MT",
+      "html_url": "https://github.com/Zylus08/INDIC-MT",
+      "description": null,
+      "fork": false,
+      "archived": false,
+      "private": false,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T08:30:37Z",
+      "default_branch": "master"
+    },
+    {
       "name": "IPS",
       "html_url": "https://github.com/Zylus08/IPS",
       "description": null,
@@ -482,7 +495,7 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-11-25T08:51:31Z",
+      "pushed_at": "2026-11-30T13:14:59Z",
       "default_branch": "master"
     },
     {
@@ -807,31 +820,15 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-11-26T19:12:34Z",
+      "pushed_at": "2026-11-26T19:12:44Z",
       "default_branch": "main"
     }
   ],
   "calendar": {
     "source": "https://github.com/users/Zylus08/contributions",
     "visibility": "Public profile calendar; may include anonymized private contributions if owner enables them. No private repository details.",
-    "raw_sha256": "d92144a729d48743e37544b9538b5001738bb45e29afae3ee046d46796f5ee0d",
+    "raw_sha256": "ec311a4134e7e5bdd67a64c162ee6c13308c59bcd105ca88238052b8c431b7a1",
     "days": [
-      {
-        "date": "2025-11-27",
-        "count": 2
-      },
-      {
-        "date": "2025-11-28",
-        "count": 4
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0
-      },
-      {
-        "date": "2025-11-30",
-        "count": 0
-      },
       {
         "date": "2025-12-01",
         "count": 0
@@ -2275,6 +2272,22 @@
       {
         "date": "2026-11-26",
         "count": 7
+      },
+      {
+        "date": "2026-11-27",
+        "count": 4
+      },
+      {
+        "date": "2026-11-28",
+        "count": 0
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0
+      },
+      {
+        "date": "2026-11-30",
+        "count": 0
       }
     ]
   }
